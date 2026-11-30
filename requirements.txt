@@ -1,0 +1,4 @@
+faster-whisper>=1.0
+# PyAV 19 quitó un argumento que faster-whisper 1.2 todavía usa (TypeError: metadata_errors)
+av<19
+numpy
